@@ -25,8 +25,10 @@ export default function ChatInterface() {
   const inputRef = useRef(null)
 
   useEffect(() => {
-    loadMessages()
-    loadUserResponses()
+    if (user) {
+      loadMessages()
+      loadUserResponses()
+    }
   }, [user])
 
   useEffect(() => {

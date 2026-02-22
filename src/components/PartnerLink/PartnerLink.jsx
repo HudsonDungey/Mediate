@@ -14,7 +14,7 @@ export default function PartnerLink() {
   const [copied, setCopied] = useState(false)
 
   useEffect(() => {
-    loadPendingRequests()
+    if (profile) loadPendingRequests()
   }, [profile])
 
   async function loadPendingRequests() {
@@ -53,6 +53,7 @@ export default function PartnerLink() {
   }
 
   function handleCopyCode() {
+    if (!profile?.invite_code) return
     navigator.clipboard.writeText(profile.invite_code)
     setCopied(true)
     setTimeout(() => setCopied(false), 2000)

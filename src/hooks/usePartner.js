@@ -52,6 +52,8 @@ export function usePartner() {
   }
 
   async function linkPartner(inviteCode) {
+    if (!profile?.id) throw new Error('Profile not loaded yet')
+
     // Find user by invite code
     const { data: targetProfile, error: findError } = await supabase
       .from('profiles')
@@ -86,6 +88,8 @@ export function usePartner() {
   }
 
   async function getPendingRequests() {
+    if (!profile?.id) return []
+
     const { data, error } = await supabase
       .from('partner_requests')
       .select(`
