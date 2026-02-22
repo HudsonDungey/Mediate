@@ -1,0 +1,137 @@
+.partner-link-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f5f0ff 0%, #fce4f3 50%, #fff5e6 100%);
+}
+
+.partner-link-card {
+  background: white;
+  border-radius: 20px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 10px 40px rgba(124, 92, 191, 0.12);
+  text-align: center;
+}
+
+.partner-link-card h1 {
+  font-size: 1.6rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.partner-link-desc {
+  color: #666;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.invite-code-section {
+  margin-bottom: 1.5rem;
+}
+
+.invite-code-section h3 {
+  font-size: 0.9rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.invite-code-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.invite-code {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #7c5cbf;
+  background: #f5f0ff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  letter-spacing: 0.1em;
+}
+
+.invite-hint {
+  font-size: 0.8rem;
+  color: #999;
+  margin-top: 0.5rem;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #e8e0f0;
+}
+
+.divider span {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.link-form {
+  text-align: left;
+}
+
+.link-form h3 {
+  font-size: 0.9rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.auth-success {
+  background: #efd;
+  color: #363;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  border: 1px solid #cec;
+  margin-bottom: 1rem;
+}
+
+.pending-requests {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.pending-requests h3 {
+  font-size: 0.9rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.request-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1rem;
+  background: #faf8ff;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  border: 1px solid #e8e0f0;
+}
+
+.btn-small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.8rem;
+}

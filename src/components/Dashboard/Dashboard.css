@@ -1,0 +1,145 @@
+.dashboard-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.dashboard-welcome {
+  margin-bottom: 2rem;
+}
+
+.dashboard-welcome h1 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 0.3rem;
+}
+
+.dashboard-welcome p {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.dashboard-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid #e8e0f0;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+  font-family: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+button.dashboard-card {
+  cursor: pointer;
+}
+
+button.dashboard-card:hover {
+  border-color: #7c5cbf;
+  box-shadow: 0 4px 20px rgba(124, 92, 191, 0.12);
+  transform: translateY(-2px);
+}
+
+.card-icon {
+  color: #7c5cbf;
+  margin-bottom: 0.3rem;
+}
+
+.dashboard-card h3 {
+  font-size: 1rem;
+  color: #333;
+  margin: 0;
+}
+
+.dashboard-card p {
+  font-size: 0.8rem;
+  color: #888;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.card-invite {
+  cursor: default;
+}
+
+.dashboard-code {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #7c5cbf;
+  background: #f5f0ff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  letter-spacing: 0.08em;
+  width: fit-content;
+}
+
+/* Partner Insights */
+.insights-section {
+  margin-top: 1rem;
+}
+
+.insights-section h2 {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 0.3rem;
+}
+
+.insights-subtitle {
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.insight-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid #e8e0f0;
+}
+
+.insight-card h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7c5cbf;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e8e0f0;
+}
+
+.insight-item {
+  margin-bottom: 1rem;
+}
+
+.insight-item:last-child {
+  margin-bottom: 0;
+}
+
+.insight-question {
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 0.3rem;
+}
+
+.insight-answer {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.4;
+}
